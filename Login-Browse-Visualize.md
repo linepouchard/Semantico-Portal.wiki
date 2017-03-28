@@ -5,9 +5,14 @@ A user can create their own login to upload their own ontologies.  Interaction w
 Anybody can browse the list of ontologies stored in the portal, see the metadata, browse a list of entities and properties, as well the annotations, notes and mappings for each entity. 
 ![](../../Images/browse.jpeg)
 
- 
+Visit ontology metadata and see classes
+[Metadata](../../Images/PO.DAAC.Datasets.jpeg) 
+[SeeClasses](../../Images/Open_Ontology_classes2.jpeg)
 
 ### Class Search
+Add a star to obtain search on word completion:
+carbon* will yield CarbonOffset and CarbonNeutral
+carbon will yield "carbon dioxide"
 
 ### Edit an ontology
 the owner of an ontology can change the metadata and upload new versions of their ontology as these become available.  Previous versions remain downloadable in OWL format only.
@@ -15,7 +20,8 @@ Note: The ESIP Semantic Portal is NOT an ontology editor.  For creating ontologi
 
 
 ### Visualize
-A visualizer for classes in an ontology is provided that shows entities in a graph with clickable content.  It is accessible from an individual ontology class view.
+A visualizer tab for classes in an ontology is provided that shows entities in a graph with clickable content.  It is accessible from an individual ontology class view.
+[Class View](../../Images/Browse_EnvAssessment.jpeg)
 
 ### Mappings
 
