@@ -1,5 +1,5 @@
 ### How To
-Login
+[Login](./Login-Browse-Visualize)
 
 Browse and visualize
 
