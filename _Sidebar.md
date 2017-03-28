@@ -1,7 +1,8 @@
 ### How To
 [Login](./Login-Browse-Visualize)
 
-Browse and visualize
+[Browse](./Login-browse-visualize)
+
 
 Upload
 
