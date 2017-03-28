@@ -3,7 +3,7 @@ A user can create their own login to upload their own ontologies.  Interaction w
 
 ### Browse
 Anybody can browse the list of ontologies stored in the portal, see the metadata, browse a list of entities and properties, as well the annotations, notes and mappings for each entity. 
-
+![](../../Images/browse.jpeg)
 
  
 
