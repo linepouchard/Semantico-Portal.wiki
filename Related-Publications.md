@@ -1,4 +1,4 @@
-Citations related to the ESIP Semantic Portal
+### Citations related to the ESIP Semantic Portal
 
 Increasing the availability and re-use of Earth science ontologies using a repository.
 Line C. Pouchard, Michael N. Huhns, Thomas W. Narock. Open Repository 2016, June: Dublin, Ireland (refereed)
@@ -21,6 +21,5 @@ LC Pouchard, MN Huhns, A Depriest. ESIP Winter Meeting, Washington, DC, January 
 A Public Cloud-based Portal for Ontology Management and Distribution.  Line Pouchard, Andrew DePriest, Michael Huhns. ESIP Federation Summer Meeting, Madison, WI, July 2012. (Presentation)
 
 
-
-Citation for Bioportal technology:
+### Citation for Bioportal technology:
 Whetzel, P.L., Noy, N.F., Shah, N.H., Alexander, P.R., Nyulas, C., Tudorache, T., and Musen, M.A.: ‘BioPortal: enhanced functionality via new Web services from the National Center for Biomedical Ontology to access and use ontologies in software applications’, Nucleic Acids Research, 2011, 39, (suppl 2), pp. W541-W545 
