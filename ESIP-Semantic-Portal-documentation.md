@@ -9,3 +9,11 @@ Ontologies are intended to be reused. Reuse improves the quality of annotations,
 ### Repurposing BioPortal technology
 We have deployed an instance of the BioPortal Ontology Repository (the parent system) to host ontologies in Earth Science.  This is reuse of a technology framework developed by the National Center for Biomedical Ontologies at Stanford University to host medical and biological ontologies.  The framework contains many features including ontology validation, visualization, metadata, search and browse features, and a recommender.  We are re-purposing the repository for Earth Science ontologies and adapting it for this domain.  One advantage of our re-purposed repository is to provide a single site where Earth Science ontologies can be found, where researchers can share their ontologies, and build additional constructs on each other’s foundation.  We have seeded the repository with some ontologies of interest in Earth Science.  Our ontology collection includes the Semantic Web Earth and Environmental Taxonomy (SWEET) and the Environment Ontology (ENVO).  ENVO contains 1911 classes.  SWEET contains over 4,000 classes and covers many foundational sub-domains of interest to Earth Science, including basic physics and mathematical processes. 
 
+### NCBO BioPortal Instance
+NCBO BioPortal Technology is made available open source as a Virtual Appliance (VA).  The ESIP Semantic Portal uses the latest available version of the NCBO Virtual Appliance: version 2.4 (April 2015) which contains the main features of NCBO Bioportal v. 4.15 (see release notes below).
+ 
+The links and documents in this section are provided courtesy of the NCBO Bioportal documentation.    NCBO maintains a wiki for working with the Portal and the VA at
+https://www.bioontology.org/wiki/index.php/Main_Page
+ 
+BioPortal Virtual Appliance Release Notes are here: https://www.bioontology.org/wiki/index.php/BioPortal_Release_Notes
+
