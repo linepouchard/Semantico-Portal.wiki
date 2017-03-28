@@ -5,7 +5,7 @@
 
 [Upload](./Upload-Edit-API)
 
-[EDIT](./Upload-Edit-API)
+[Edit](./Upload-Edit-API)
 
 [API](./Upload-Edit-API)
 
