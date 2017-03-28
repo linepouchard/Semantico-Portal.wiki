@@ -9,7 +9,7 @@
 
 [API](./Upload-Edit-API)
 
-Class Search
+[Class Search](./Login-browse-visualize)
 
 Mappings
 
