@@ -1,3 +1,1 @@
-Welcome to the Semantic-Portal wiki!  This wiki contains documentation for the ESIP Semantic Portal located 
-
-<a href="http://semanticportal.esipfed.org">here</A>.
+Welcome to the Semantic-Portal wiki!  This wiki contains documentation for the ESIP Semantic Portal located <a href="http://semanticportal.esipfed.org">here</A>.
