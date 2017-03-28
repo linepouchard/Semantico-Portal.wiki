@@ -3,12 +3,11 @@
 
 [Browse](./Login-browse-visualize)
 
+[Upload](./Upload-Edit-API)
 
-Upload
+[EDIT](./Upload-Edit-API)
 
-Edit
-
-API
+[API](./Upload-Edit-API)
 
 Class Search
 
