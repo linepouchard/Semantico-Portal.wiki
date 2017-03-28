@@ -5,8 +5,8 @@ A user can create their own login to upload their own ontologies.  Interaction w
 Anybody can browse the list of ontologies stored in the portal, see the metadata, browse a list of entities and properties, as well the annotations, notes and mappings for each entity. 
 ![](../../Images/browse.jpeg)
 
-Visit ontology metadata and see classes
-[Metadata](../../Images/PO.DAAC.Datasets.jpeg) 
+Visit ontology 
+[Metadata](../../Images/PO.DAAC.Datasets.jpeg) and 
 [SeeClasses](../../Images/Open_Ontology_classes2.jpeg)
 
 ### Class Search
