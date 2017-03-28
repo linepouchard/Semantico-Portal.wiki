@@ -17,3 +17,6 @@ https://www.bioontology.org/wiki/index.php/Main_Page
  
 BioPortal Virtual Appliance Release Notes are here: https://www.bioontology.org/wiki/index.php/BioPortal_Release_Notes
 
+### Organizational Structure 
+
+The ESIP Semantic Portal is currently deployed on the ECITE AWS instance as part of the collaboration between ESIP and ECITE.  ECITE is an NSF-supported AWS cloud instance.
