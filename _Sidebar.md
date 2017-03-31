@@ -11,9 +11,9 @@
 
 [Class Search](./Login-browse-visualize)
 
-Mappings
+[Mappings](./Login-Browse-Visualize)
 
-Recommender
+[Recommender](./Login-Browse-Visualize)
 
-Annotator
+[Annotator](./Login-Browse-Visualize)
 
