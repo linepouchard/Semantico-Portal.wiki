@@ -21,7 +21,7 @@ Note: The ESIP Semantic Portal is NOT an ontology editor.  For creating ontologi
 
 ### Visualize
 A visualizer tab for classes in an ontology is provided that shows entities in a graph with clickable content.  It is accessible from an individual ontology class view.
-[Class View](../../Images/Browse_EnvAssessment.jpeg)
+[Class View](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Browse_EnvAssessment.jpeg)
 
 ### Mappings
 
