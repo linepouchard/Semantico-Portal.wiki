@@ -26,7 +26,7 @@ Note: The ESIP Semantic Portal is NOT an ontology editor.  For creating ontologi
 
 ### Ontology page details
 This is obtained from the version link under Submissions.  The class list on the left is searchable.  The right panel contains details, a visualizer, notes and mappings for each class.  The visualizer tab shows entities in a graph with clickable content.  It is accessible from an individual ontology
-[class view](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Browse_EnvAssessment2.jpeg).
+[class view](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Browse_EnvAssessment2.png).
 
 ### Mappings
 Existing mappings between ontology classes are displayed here. Currently the ESIP Semantic Portal supports adding manual mappings between individual classes.  Uploading batch mappings is on the way. 
