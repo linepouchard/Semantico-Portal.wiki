@@ -5,10 +5,10 @@ A user can create their own login to upload their own ontologies.  Interaction w
 Anybody can browse the list of ontologies stored in the portal, see the metadata, browse a list of entities and properties, as well the annotations, notes and mappings for each entity. 
 [Browse Ontology List](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/browse.jpeg)
 
-Visit ontology 
-[Metadata](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/PO.DAAC.Datasets.jpeg) by clicking on an ontology.
+Visit an ontology 
+[metadata](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/PO.DAAC.Datasets.jpeg) by clicking on an ontology.
  
-[See Classes](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Open_Ontology_classes2.jpeg) by clicking on the version link under submissions
+[See the Classes list](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Open_Ontology_classes2.jpeg) by clicking on the version link under submissions 
 
 ### Class Search
 Add a star to obtain search on word completion:
@@ -25,6 +25,7 @@ A visualizer tab for classes in an ontology is provided that shows entities in a
 [Class View](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Browse_EnvAssessment2.jpeg)
 
 ### Mappings
+Currently the ESIP Semantic Portal supports manual mappings of individual classes
 
 ### Recommender
 
