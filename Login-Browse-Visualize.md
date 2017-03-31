@@ -8,7 +8,7 @@ Anybody can browse the list of ontologies stored in the portal, see the metadata
 Visit ontology 
 [Metadata](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/PO.DAAC.Datasets.jpeg) by clicking on an ontology.
  
-[SeeClasses](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Open_Ontology_classes2.jpeg) by clicking on the version link under submissions
+[See Classes](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Open_Ontology_classes2.jpeg) by clicking on the version link under submissions
 
 ### Class Search
 Add a star to obtain search on word completion:
@@ -22,7 +22,7 @@ Note: The ESIP Semantic Portal is NOT an ontology editor.  For creating ontologi
 
 ### Visualize
 A visualizer tab for classes in an ontology is provided that shows entities in a graph with clickable content.  It is accessible from an individual ontology class view.
-[Class View](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Browse_EnvAssessment.jpeg)
+[Class View](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Browse_EnvAssessment2.jpeg)
 
 ### Mappings
 
