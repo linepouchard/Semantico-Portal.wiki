@@ -2,8 +2,7 @@
 The top banner allows to browse ontologies and classes, search for a term across all ontologies, see mappings between ontology terms, find recommended ontologies and classes for a piece of text, and look at projects.
 
 ### Browse
-Anybody can browse the list of ontologies stored in the portal, see some statistics, and read a brief description of each ontology.  The named links from this list can be used to reach the ontologies of interest.
-[browse ontology list](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/browse.jpeg)
+Anybody can[browse the list of ontologies] (https://github.com/linepouchard/Semantico-Portal/tree/master/Images/browse.jpeg) stored in the portal, see some statistics, and read a brief description of each ontology.  The named links from this list can be used to reach the ontologies of interest.
 
 ### Login 
 A user can create their own login which is needed to upload their own ontologies.  Interaction with the portal’s APIs requires the use of a Public Key (PKI) in addition.
