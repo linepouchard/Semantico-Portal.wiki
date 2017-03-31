@@ -3,11 +3,11 @@ A user can create their own login to upload their own ontologies.  Interaction w
 
 ### Browse
 Anybody can browse the list of ontologies stored in the portal, see the metadata, browse a list of entities and properties, as well the annotations, notes and mappings for each entity. 
-![](../Images/browse.jpeg)
+![](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/browse.jpeg)
 
 Visit ontology 
-[Metadata](../Images/PO.DAAC.Datasets.jpeg) and 
-[SeeClasses](../Images/Open_Ontology_classes2.jpeg)
+[Metadata](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/PO.DAAC.Datasets.jpeg) and 
+[SeeClasses](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Open_Ontology_classes2.jpeg)
 
 ### Class Search
 Add a star to obtain search on word completion:
