@@ -6,8 +6,9 @@ Anybody can browse the list of ontologies stored in the portal, see the metadata
 [Browse Ontology List](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/browse.jpeg)
 
 Visit ontology 
-[Metadata](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/PO.DAAC.Datasets.jpeg) and 
-[SeeClasses](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Open_Ontology_classes2.jpeg)
+[Metadata](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/PO.DAAC.Datasets.jpeg) by clicking on an ontology.
+ 
+[SeeClasses](https://github.com/linepouchard/Semantico-Portal/tree/master/Images/Open_Ontology_classes2.jpeg) by clicking on the version link under submissions
 
 ### Class Search
 Add a star to obtain search on word completion:
